@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@mlynch](https://github.com/mlynch) in [mlynch/nextjs-tailwind-ionic-capacitor-starter](https://github.com/mlynch/nextjs-tailwind-ionic-capacitor-starter).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # Next.js + Tailwind CSS + Ionic Framework + Capacitor Mobile Starter
 
 ![Screenshot](./screenshot.png)
